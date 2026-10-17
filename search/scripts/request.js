@@ -11,6 +11,8 @@ const services = [
 	{ name: '抖音', icon: 'tiktok', url: 'https://www.douyin.com/', action: 'select', requiresCodec: true },
 	{ name: '虎牙', icon: 'huya', url: 'https://www.huya.com/', action: 'select', requiresCodec: true },
 	{ name: '斗鱼', icon: 'douyu', url: 'https://www.douyu.com/', action: 'select', requiresCodec: true },
+	{ name: '麦田影院', icon: 'maitian', url: 'https://www.mtyy2.com/', action: 'select', requiresCodec: true },
+	{ name: '爱电影', icon: 'aidianying', url: 'https://kuhh4jo.com/', action: 'select', requiresCodec: true },
 	{ name: 'YouTube', icon: 'youtube', url: 'https://youtube.com/', action: 'select', requiresCodec: false },
 	{ name: 'Twitch', icon: 'twitch', url: 'https://www.twitch.tv/', action: 'select', requiresCodec: true },
 	{ name: 'Archive', icon: 'archive', url: 'https://archive.org/details/movies', action: 'select', requiresCodec: true },
